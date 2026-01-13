@@ -1,0 +1,9 @@
+set commit-order = default
+
+# Limit number of commits loaded by default to 1000
+set main-options = -n 1000
+
+# Don't show diffstat
+set log-options =
+
+set main-view = date:relative author:abbreviated id commit-title:graph=v2,refs=true
