@@ -10,3 +10,7 @@ set main-view = date:relative author:abbreviated id commit-title:graph=v2,refs=t
 bind main <C-s>	!tig-trailer sign %(commit)
 bind main <C-r>	!tig-trailer rb %(commit)
 bind main <C-a>	!tig-trailer ab %(commit)
+
+bind main r !git revise -e %(commit)
+bind main R !git history reword %(commit) --update-refs=branches
+bind generic T !git notes edit %(commit)
